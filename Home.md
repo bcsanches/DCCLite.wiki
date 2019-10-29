@@ -1,6 +1,6 @@
 Welcome to the DCCLite wiki!
 
-DCCLite is a software collection that allow you to configure and create an [Arduino](https://www.arduino.cc/) network for controlling model railroad devices, called [devices].
+DCCLite is a software collection that allow you to configure and create an [Arduino](https://www.arduino.cc/) network for controlling model railroad devices, called [devices](https://github.com/bcsanches/DCCLite/wiki/Devices).
 
 Each device (or Arduino node on the network) can be configured to have one or more [decoders], that would be responsible to controlling the physical devices on your layout, like servo motors, leds, signals, etc; or reading state from input devices like sensors and report back to the central software that coordinate all the work called [Broker].
 
