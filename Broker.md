@@ -1,0 +1,1 @@
+**Broker** is the main software used by DCCLite, it coordinates the workload between all [devices (Arduinos)](https://github.com/bcsanches/DCCLite/wiki/Devices) and can communicate with [JMRI](https://www.jmri.org/).
