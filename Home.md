@@ -6,7 +6,7 @@ Each device (or Arduino node on the network) can be configured to have one or mo
 
 The Broker simple acts like a central hub that coordinate all the devices work and provide communication with known software, like [JMRI](https://www.jmri.org), that you can use a PC for controlling your model railroad or even your mobile phone.
 
-For helping you getting started, please take a look on our [Getting Started] guide.
+For helping you getting started, please take a look on our [Getting Started](https://github.com/bcsanches/DCCLite/wiki/Getting-Started) guide.
 
 
 
