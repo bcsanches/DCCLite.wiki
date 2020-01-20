@@ -5,6 +5,6 @@ For example, if you have a LED on your layout and would like to use DCCLite to t
 This means that decoders for DCCLite are like physical decoders on an DCC system, but represented as virtual decoder on a device.
 
 The supported decoders are:
-* [Sensor Decoder](SensorDecoder)
+* [Sensor Decoder](Sensor-Decoder)
 * [Output Decoder](Output-Decoder)
-* [Servo Turnout](ServoTurnoutDecoder)
+* [Servo Turnout](Servo-Turnout-Decoder)
