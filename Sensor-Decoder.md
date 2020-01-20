@@ -1,4 +1,4 @@
-A sensor decoder is a decoder that runs on a [Device](Device) and watch an Arduino digital pin looking for input.
+A sensor decoder is a decoder that runs on a [Device](Devices) and watch an Arduino digital pin looking for input.
 
 The sensor will send a notification when the pin state changes, also it supports [debouncing](https://www.arduino.cc/en/tutorial/debounce) logic for avoiding false notifications.
 
