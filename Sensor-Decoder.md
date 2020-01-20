@@ -4,7 +4,7 @@ The sensor will send a notification when the pin state changes, also it supports
 
 Also user is able to add a delay to state changes if necessary.
 
-The Sensor Decoder requires the following parameters on the [decoders configuration] file:
+The Sensor Decoder requires the following parameters on the [decoders configuration file](DeviceConfigurationFile) file:
 * name: the user name for identifying the object
 * class: must be "Sensor"
 * pin: the pin number for the sensor to watch for
