@@ -7,4 +7,4 @@ This means that decoders for DCCLite are like physical decoders on an DCC system
 The supported decoders are:
 * [Sensor Decoder](SensorDecoder)
 * [Output Decoder](OutputDecoder)
-* [Servo Turnout] (ServoTurnoutDecoder)
+* [Servo Turnout](ServoTurnoutDecoder)
